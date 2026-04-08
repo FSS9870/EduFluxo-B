@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <html lang="pt-br"></html>
+    <title>Cadastro</title>
+</head>
+
+<body>
+    <div id="selecao-cargo">
+        <h1>Selecione o cargo</h1>
+        <button onclick="Professor()">Professor</button>
+        <button onclick="Secretaria()">Secretária</button>
+        <button onclick="Diretor()">Diretor</button>
+    </div>
+
+    <script src="script.js"></script>
+
+    <div id="cadastro" style="display: none;">
+        <h2>Cadastro de Professor</h2>
+        <form action="/index.html" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome"></input>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"></input>
+
+            <label for="senha">Senha do tipo</label>
+            <input type="password" id="senha" name="senha"></input>
+
+            <input type="submit" value="Cadastrar">
+        </form>
+</body>
