@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Edufluxo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86c9ce2ef5480a802ccd4d8f44ab6a9e132cc183")]
 [assembly: System.Reflection.AssemblyProductAttribute("Edufluxo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Edufluxo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
